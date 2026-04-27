@@ -1,0 +1,44 @@
+# Federated branch registry — one SQLite file per branch.
+branches:
+  - id: delhi
+    name: AutoCare Delhi (Connaught Place)
+    city: Delhi
+    state: Delhi
+    db_path: data/branches/delhi.db
+  - id: mumbai
+    name: AutoCare Mumbai (Andheri)
+    city: Mumbai
+    state: Maharashtra
+    db_path: data/branches/mumbai.db
+  - id: bengaluru
+    name: AutoCare Bengaluru (Whitefield)
+    city: Bengaluru
+    state: Karnataka
+    db_path: data/branches/bengaluru.db
+  - id: chennai
+    name: AutoCare Chennai (Guindy)
+    city: Chennai
+    state: Tamil Nadu
+    db_path: data/branches/chennai.db
+  - id: pune
+    name: AutoCare Pune (Hinjewadi)
+    city: Pune
+    state: Maharashtra
+    db_path: data/branches/pune.db
+  - id: hyderabad
+    name: AutoCare Hyderabad (Gachibowli)
+    city: Hyderabad
+    state: Telangana
+    db_path: data/branches/hyderabad.db
+  - id: kolkata
+    name: AutoCare Kolkata (Salt Lake)
+    city: Kolkata
+    state: West Bengal
+    db_path: data/branches/kolkata.db
+  - id: ahmedabad
+    name: AutoCare Ahmedabad (SG Highway)
+    city: Ahmedabad
+    state: Gujarat
+    db_path: data/branches/ahmedabad.db
+
+reference_db: data/reference/catalog.db

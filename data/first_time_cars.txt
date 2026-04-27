@@ -1,0 +1,62 @@
+# First-time cars (no service history). Use these for Scenario C tests.
+# Format: brand, model, variant, year, km
+Maruti Suzuki, Brezza, Diesel Automatic, 2021, 40000 km
+Tata, Nexon, Petrol Manual, 2023, 10000 km
+Volkswagen, Virtus, Petrol Manual, 2018, 10000 km
+Maruti Suzuki, Swift, Petrol Manual, 2023, 40000 km
+Kia, Seltos, Petrol Manual, 2024, 40000 km
+Tata, Nexon, Diesel Manual, 2022, 40000 km
+Kia, Carnival, CNG Manual, 2024, 60000 km
+Honda, City, Petrol Manual, 2019, 80000 km
+MG, ZS EV, Petrol Automatic, 2021, 20000 km
+Tata, Altroz, CNG Manual, 2019, 80000 km
+Tata, Nexon, Petrol Automatic, 2020, 20000 km
+Tata, Harrier, Diesel Manual, 2022, 80000 km
+Skoda, Slavia, Diesel Automatic, 2024, 60000 km
+MG, Gloster, Diesel Manual, 2021, 60000 km
+Kia, Carens, Diesel Manual, 2019, 80000 km
+Honda, Amaze, CNG Manual, 2022, 10000 km
+Toyota, Urban Cruiser, Petrol Automatic, 2024, 10000 km
+Tata, Harrier, Diesel Manual, 2023, 20000 km
+Toyota, Urban Cruiser, Diesel Manual, 2022, 10000 km
+Hyundai, Venue, Petrol Manual, 2023, 80000 km
+Toyota, Urban Cruiser, CNG Manual, 2023, 10000 km
+Skoda, Kushaq, Petrol Automatic, 2019, 20000 km
+Toyota, Glanza, CNG Manual, 2024, 40000 km
+Toyota, Urban Cruiser, Diesel Manual, 2022, 40000 km
+Skoda, Octavia, Diesel Automatic, 2024, 80000 km
+Toyota, Glanza, Diesel Manual, 2018, 40000 km
+Tata, Nexon, Diesel Manual, 2021, 20000 km
+MG, Hector, Diesel Manual, 2019, 60000 km
+Maruti Suzuki, Brezza, Petrol Manual, 2019, 20000 km
+MG, Hector, Diesel Manual, 2019, 80000 km
+Tata, Altroz, Diesel Automatic, 2024, 40000 km
+Kia, Seltos, Petrol Automatic, 2019, 80000 km
+Honda, Elevate, Diesel Manual, 2020, 20000 km
+Honda, City, Petrol Automatic, 2021, 20000 km
+Maruti Suzuki, Brezza, Diesel Automatic, 2021, 20000 km
+Maruti Suzuki, Brezza, CNG Manual, 2018, 20000 km
+MG, Astor, Diesel Manual, 2021, 80000 km
+Kia, Sonet, Petrol Manual, 2023, 60000 km
+Honda, Amaze, CNG Manual, 2018, 80000 km
+Hyundai, Creta, CNG Manual, 2019, 80000 km
+MG, Hector, CNG Manual, 2024, 20000 km
+Honda, City, Diesel Automatic, 2019, 80000 km
+Skoda, Octavia, CNG Manual, 2023, 40000 km
+Honda, City, Diesel Manual, 2018, 60000 km
+Skoda, Slavia, Diesel Manual, 2018, 10000 km
+Toyota, Urban Cruiser, Petrol Automatic, 2021, 80000 km
+Honda, WR-V, Diesel Automatic, 2019, 10000 km
+Volkswagen, Tiguan, Petrol Automatic, 2023, 60000 km
+Tata, Harrier, Petrol Automatic, 2024, 80000 km
+Hyundai, Verna, Diesel Manual, 2024, 40000 km
+Kia, Carens, Petrol Manual, 2023, 40000 km
+MG, Gloster, Diesel Manual, 2019, 10000 km
+Hyundai, Verna, Diesel Manual, 2021, 20000 km
+Mahindra, Scorpio-N, Diesel Manual, 2020, 40000 km
+Honda, City, Petrol Manual, 2019, 20000 km
+Tata, Nexon, CNG Manual, 2023, 80000 km
+Skoda, Octavia, CNG Manual, 2018, 20000 km
+Hyundai, Creta, Petrol Manual, 2020, 80000 km
+Mahindra, XUV700, CNG Manual, 2022, 80000 km
+MG, Astor, Petrol Manual, 2022, 20000 km
